@@ -1,12 +1,12 @@
 {
   "enabled": true,
-  "updateId": "OTA_002",
+  "updateId": "OTA_003",
   "platform": "android",
-  "bundleVersion": 2,
+  "bundleVersion": 3,
   "nativeBuildNumber": 1,
   "runtimeVersion": "1.0.0",
   "hermesBytecodeVersion": 98,
   "rollbackEnabled": false,
-  "rollbackVersion": 1,
-  "bundleUrl": "https://github.com/Hemender689/ota-sdk-updates/releases/download/v1.0.0/index.android.hbc"
+  "rollbackVersion": 2,
+  "bundleUrl": "https://github.com/Hemender689/ota-sdk-updates/releases/download/v1.0.1/index.android.hbc"
 }
